@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BrewFinder – Cafe Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Top Masthead -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <span class="steam s1"></span>
+          <span class="steam s2"></span>
+          ☕
+        </div>
+        <span>BrewFinder</span>
+      </div>
+
+      <div class="search-box">
+        <input id="query" type="search" placeholder="City, area or cafe name" aria-label="Search" />
+        <button id="go" type="button" disabled>Search</button>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="nearMe" class="pill-btn" type="button" disabled>◎ Near me</button>
+        <button id="saved" class="pill-btn" type="button" disabled>
+          ♥ Favorites <span id="favCount" class="fav-count">0</span>
+        </button>
+        <button id="surprise" class="pill-btn" type="button" disabled>🎲 Surprise me</button>
+      </div>
+    </header>
+
+    <!-- Main Split Workspace -->
+    <main class="workspace">
+      <aside class="sidebar">
+        <div class="status-strip">
+          <p id="status">Loading the map…</p>
+          <select id="sort" class="sort-label" aria-label="Sort cafes">
+            <option value="rating">Sort: Rating</option>
+            <option value="study">Sort: Study score</option>
+            <option value="distance">Sort: Distance</option>
+          </select>
+        </div>
+
+        <ul id="list">
+          <li class="empty">
+            <span class="big" aria-hidden="true">🗺️</span>
+            <h2>Ready for a coffee?</h2>
+            <p>Press <strong>Near me</strong> or search any neighborhood to load live cafes from Google Maps.</p>
+          </li>
+        </ul>
+      </aside>
+
+      <section class="map-section">
+        <div class="filter-bar">
+          <div class="filter-group">
+            <select id="radius" class="filter-pill" aria-label="Search distance">
+              <option value="1000">Within 1 km</option>
+              <option value="2000" selected>Within 2 km</option>
+              <option value="5000">Within 5 km</option>
+            </select>
+            <select id="minRating" class="filter-pill" aria-label="Minimum rating">
+              <option value="0">Any rating</option>
+              <option value="4">4.0+ stars</option>
+              <option value="4.5">4.5+ stars</option>
+            </select>
+            <select id="budget" class="filter-pill" aria-label="Budget">
+              <option value="">Any budget</option>
+              <option value="INEXPENSIVE">₹ Low</option>
+              <option value="MODERATE">₹₹ Medium</option>
+              <option value="EXPENSIVE">₹₹₹ High</option>
+            </select>
+            <select id="study" class="filter-pill" aria-label="Study tag">
+              <option value="">Any study tag</option>
+              <option>Good Wi-Fi</option>
+              <option>Plug points</option>
+              <option>Quiet</option>
+              <option>Pocket friendly</option>
+            </select>
+          </div>
+          <button id="thisArea" type="button" disabled>↻ Search this area</button>
+        </div>
+
+        <div id="map"></div>
+
+        <div id="mapPopup" class="map-popup hidden" role="dialog" aria-label="Selected cafe">
+          <button type="button" class="popup-close" id="popupClose" aria-label="Close preview">×</button>
+          <div id="popupPhoto" class="popup-photo" aria-hidden="true">☕</div>
+          <div class="popup-info">
+            <div class="popup-title" id="popupTitle"></div>
+            <div class="popup-meta" id="popupMeta"></div>
+            <div class="popup-tags" id="popupTags"></div>
+          </div>
+          <a id="popupDirections" class="popup-cta" href="#" target="_blank" rel="noopener noreferrer">Directions</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
