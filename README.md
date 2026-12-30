@@ -22,7 +22,10 @@ HTML, CSS, JavaScript, Google Maps API. Built with AI assistance.
 - A demo key is for testing and may not provide photos.
 
 ## Screenshots
-Add your screenshots and a short screen recording here.
+![Home page](home.png)
+![Cafe results](results.png)
 
 ## What I learned
-Write two or three points in your own words.
+- How a website gets live data from an API.
+- How to use async and await to wait for that data.
+- How to save tags and favorites with localStorage.
