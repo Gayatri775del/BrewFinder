@@ -22,8 +22,8 @@ HTML, CSS, JavaScript, Google Maps API. Built with AI assistance.
 - A demo key is for testing and may not provide photos.
 
 ## Screenshots
-![Home page](home.png)
-![Cafe results](results.png)
+![Home page](Home.png)
+![Cafe results](Results.png)
 
 ## What I learned
 - How a website gets live data from an API.
