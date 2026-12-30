@@ -18,9 +18,13 @@ Students need places to study. BrewFinder lets you find cafes nearby and tag the
 | ↕️ Sort and filter | By rating, distance, budget and tags |
 | ❤️ Favorites | Saved in your browser |
 | 🎲 Surprise me | Picks a cafe for you |
+| ☕ Coffee pour | Coffee fills the screen as you scroll |
 
 ## 📸 Results
 ![Cafe results](Results.png)
+
+## 🎥 Demo
+https://github.com/user-attachments/assets/e7f6a461-87c0-47ea-a337-9b22c6f99865
 
 ## 🚀 Run it
 1. Get a [Maps Demo Key](https://developers.google.com/maps/demo-key).
